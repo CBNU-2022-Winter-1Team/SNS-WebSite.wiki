@@ -14,7 +14,7 @@
  - Create       
 새로운 파일을  만들 때    
 
-ex) Create : Login.jsp (#1234)      
+ex) Create Login.jsp (#1234)      
     
 ## 네이밍 컨벤션    
  - lowerCamelCase : variable, method    
