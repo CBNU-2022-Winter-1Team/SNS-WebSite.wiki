@@ -17,8 +17,11 @@
 ex) Create LoginPage.jsp (#1234)      
     
 ## 네이밍 컨벤션    
- - lowerCamelCase : variable, method    
- - PascalCase : file name, Class, function, JavaScript function, custom hook    
+ - lowerCamelCase : variable, method, JavaScript function    
+ - PascalCase : file name, Class, custom hook, React component(function, class)<br/><br/>
+Reac Component 권장사항 : [Page/Context]|ComponentName|[Type] <br/><br/>
+ex) LoginInsertFrame, LoginEnterButton, ChatConversationButton<br/><br/>
+
  - Snake_Case : 데이터베이스     
  - 모두 대문자로 표시 : global 변수
  - use___ : Hook API
