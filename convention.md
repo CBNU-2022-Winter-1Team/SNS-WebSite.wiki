@@ -1,17 +1,17 @@
 ## commit 컨벤션    
- - Update :     
+ - Update     
 기능이나 파일의 내용을 변경했을 때
 
- - Delete :     
+ - Delete      
 기능이나 파일을 삭제 했을 때    
 
- - Fix :    
+ - Fix     
 경고표시나 에러를 수정했을 때
 
- - Add :     
+ - Add      
 기능을 추가했을 때
 
- - Create :      
+ - Create       
 새로운 파일을  만들 때    
 
 ex) Create : Login.jsp (#1234)      
